@@ -1,4 +1,4 @@
-# FakePlayerHelper插件游戏命令
+# FakePlayerHelper 插件游戏命令
 **根命令为`/fp`,可以直接在游戏中输入`/help fp`获取帮助信息**  
 **标注有"*"的参数为可选参数**
 ```
